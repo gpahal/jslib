@@ -106,7 +106,7 @@ catalog:
   micromark-extension-gfm: ^3.0.0
   micromark-extension-math: ^3.1.0
   micromark-util-normalize-identifier: ^2.0.1
-  minimatch: ^11.0.9
+  minimatch: ^11.0.10
   next: ^16.4.6
   postcss: ^8.5.33
   postcss-html: ^2.0.1
